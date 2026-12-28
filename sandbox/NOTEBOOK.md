@@ -8174,13 +8174,13 @@ open question, what winds the band up. Nothing here touches `HYPOTHESIS.md`. Spo
 - On a test: "we really need to focus on finding the thing that our squeeze snap process generates that might be
   measurable." And: "wouldn't there be some sort of trace to measure if, in fact, the gravitational intertwining is real?
   Wouldn't the waves cast off from there have some sort of signature?"
-- On how to hold the leads below: "I don't want to go down that [yet], but I would like to note it as something that we
-  think might be evidentiary for our idea. Once someone has kind of gone through and mapped that data."
+- On the pulsar data (lead 4 below): "I don't want to go down that [...] so far, but I would like to note it as something
+  that we think might be evidentiary for our idea. Once someone has kind of gone through and mapped that data."
 
 **Whose is whose.** His: the squeeze of opposed fields, the black hole as the cauldron, the touch as the snap and as
 the first observation, the substrate question, and that wound-up gravity should leave waves with a signature. Suggested by
-Claude: that a magnetic field can turn gravitational waves into light (the "trickle"), and the three leads below, with
-twist as the signature. He asked for all three to be written down.
+Claude: that a magnetic field can turn gravitational waves into light (the "trickle"), and the leads below, with twist
+as the signature. He asked for them to be written down.
 
 **Read back.** Wound gravitational waves tighten inside a black hole and raise magnetic fields that oppose each other.
 The hole squeezes them until they touch. The touch releases the stored energy, partly as light, and that is the snap,
@@ -8215,7 +8215,7 @@ run. One piece of arithmetic is below.
   dark matter and gravity in the whirlpools outside it. So in her picture light could not be what sets off the snap,
   though the gravity that arrives could.
 
-*Possible evidence, to note and not to claim (three leads; none is a prediction yet)*
+*Possible evidence, to note and not to claim (four leads; none is a prediction yet)*
 
 None gives a number, and a lead that could be counted as a win whichever way it came out is not a test. They are kept
 here, dated, for when someone has mapped the data. A registered prediction would need Emily's rules 4 and 13.
@@ -8251,6 +8251,15 @@ here, dated, for when someone has mapped the data. A registered prediction would
      swallowed energy does not show up as the hole's mass; then he would have to say where it goes.
    - Published papers linking the two run the other way: black holes as the *source* of dark energy, not a drain (Farrah,
      Croker et al. 2023, ApJL 944 L31; disputed). On the call Claude said a paper has them soaking it up. That was wrong.
+4. **The background hum in the pulsar data.** Pulsar timing groups reported in 2023 a background of very long gravitational
+   waves crossing the galaxy (NANOGrav, arXiv:2306.16213). The leading explanation is pairs of giant black holes; a part
+   left over from the early universe is not ruled out (general knowledge, to verify). The timing data are public
+   (NANOGrav 15-year data set, Zenodo, DOI 10.5281/zenodo.16051178). No look has been run.
+   - The catch: these arrays are blind to an overall twist. Only a twist that differs from one part of the sky to another
+     could show, and that needs a much stronger signal (Belgacem and Kamionkowski 2020, arXiv:2004.05480). On the call
+     Claude said the check had been run without finding a clear twist; the plainer truth is that it cannot be seen this
+     way yet.
+   - So for now it could speak to whether early waves exist, not to which way they turn.
 
 *His question: is it the underlying physics that changes?* It has a respectable small version: in standard theory the
 electromagnetic and weak forces were one until the early universe cooled, then separated in a change of state. The
