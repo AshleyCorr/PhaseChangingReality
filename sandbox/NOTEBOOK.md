@@ -8151,3 +8151,120 @@ and no prediction written.
    be what does the winding?
 
 Drafted with Claude (Anthropic) in conversation with Ashley.
+
+## 28 December 2026, midday: gravity and magnetism squeezed in the black hole until they touch; is it the physics that changes? (Ashley, verbatim, voice chat with Claude)
+
+Not Emily's; Ashley's, for his companion "crystal model". Follows the slack band entry above and tries to answer its
+open question, what winds the band up. Nothing here touches `HYPOTHESIS.md`. Spoken words, with filler removed.
+
+**His words**
+
+- The picture: "scale doesn't matter. [...] But when the gravitational waves intertwine and start to constrict because
+  they are playing against each other, [...] maybe it creates a magnetic field that is pushed against its other opposite
+  pole. Infinitely hard, until that push, the two opposing magnetic fields touch, and that is what causes the bounce
+  that gives us the unfolding and the snapping of the band."
+- The energy: "the missing energy has something to do with gravitational waves or gravitational forces and magnetic
+  forces being pushed together, being squeezed perhaps inside the cauldron of the black hole [...] And that energy
+  released when the two touch, perhaps that's our observation that turns everything loose."
+- The black hole's part: "The black hole is the cauldron that gives us the squeeze and the heat. To generate what's
+  needed to turn that trickle of light into enough light to push out."
+- His questions: "that would answer the expansion problem, yes?" And on the speeding up: "is it because the substrate
+  that it's expanding through has gotten thinner or more conducive?"
+- "are we bumping up against thinking that the underlying physics is what changes?"
+- On a test: "we really need to focus on finding the thing that our squeeze snap process generates that might be
+  measurable." And: "wouldn't there be some sort of trace to measure if, in fact, the gravitational intertwining is real?
+  Wouldn't the waves cast off from there have some sort of signature?"
+- On how to hold the leads below: "I don't want to go down that [yet], but I would like to note it as something that we
+  think might be evidentiary for our idea. Once someone has kind of gone through and mapped that data."
+
+**Whose is whose.** His: the squeeze of opposed fields, the black hole as the cauldron, the touch as the snap and as
+the first observation, the substrate question, and that wound-up gravity should leave waves with a signature. Suggested by
+Claude: that a magnetic field can turn gravitational waves into light (the "trickle"), and the three leads below, with
+twist as the signature. He asked for all three to be written down.
+
+**Read back.** Wound gravitational waves tighten inside a black hole and raise magnetic fields that oppose each other.
+The hole squeezes them until they touch. The touch releases the stored energy, partly as light, and that is the snap,
+the first observation, and the start of the next universe.
+
+**Assessment (ours, unverified; general knowledge, to verify, except where a source is given).** No simulation has been
+run. One piece of arithmetic is below.
+
+*What checks out*
+- **Opposed magnetic fields squeezed until they touch do snap and release energy.** This is magnetic reconnection:
+  field lines of opposite direction are pressed together, break, rejoin, and turn magnetic energy into heat and motion.
+  It is worked out for the space just outside spinning black holes, where the hole's own rotation presses the opposed
+  lines together (Comisso and Asenjo 2020, arXiv:2012.00879). It is the nearest published thing to his picture.
+- **Gravitational waves do turn into light in a magnetic field** (the Gertsenshtein effect, 1961-62). The chance for a
+  wave crossing a field B over a distance L is about 4 pi G B^2 L^2 (natural units; review, arXiv:2501.11723, eq. 140),
+  so it grows with a stronger field and a longer path. It is tiny everywhere it has been worked out for real objects.
+- **Space can stretch faster than light.** Nothing moves through space faster than light when it does.
+
+*What does not, or is not there yet*
+- **Which poles.** Opposite magnetic poles attract. It is like poles, or field lines running in opposite directions,
+  that resist being pushed together. The picture survives if "opposing" is read that way. Kind: measurement.
+- **Where the magnetism comes from.** Gravitational waves need a magnetic field already there to make light; no
+  published way is known to us for them to raise one from nothing (no search done). Kind: theory's structure.
+- **Light may start the bang, but it cannot speed the expansion up.** Light thins out faster than matter as space
+  stretches, and its gravity slows the expansion. Kind: measurement. So this does not answer the expansion problem.
+  What is left behind still has to be something that does not thin.
+- **No substrate.** No medium that space expands through has been found. A thinner one is not needed: with a constant
+  energy in every piece of space, more space means more push.
+- **Reconnection outside is not a bounce inside.** The published cases release energy outside the horizon and take it
+  from the hole's spin. Nothing published that we know of carries this to the center.
+- **Against step 2 of Emily's picture.** There, photons cannot get through the curled slab; every kind of energy becomes
+  dark matter and gravity in the whirlpools outside it. So in her picture light could not be what sets off the snap,
+  though the gravity that arrives could.
+
+*Possible evidence, to note and not to claim (three leads; none is a prediction yet)*
+
+None gives a number, and a lead that could be counted as a win whichever way it came out is not a test. They are kept
+here, dated, for when someone has mapped the data. A registered prediction would need Emily's rules 4 and 13.
+
+1. **Twisted magnetic fields in the empty voids.** If magnetism takes part in the snap, a universe is born with magnetic
+   fields, and the handed flaw should twist them one way.
+   - Measured: gamma rays from distant galaxies point to weak fields in the voids, at least about 10^-16 gauss. That
+     bound is inferred, not direct, and is debated (arXiv:1309.2315).
+   - The twist has been looked for. A 2.5 sigma hint of left-handed twist in early Fermi data (Tashiro et al. 2014) went
+     away with more than 11 years of data: a fluctuation (Kachelriess and Martinez 2020, arXiv:2008.06279; Asplund et al.
+     2020, arXiv:2005.13065). **As of now there is no sign of a twist.** On the call Claude called it an unsettled hint;
+     that was out of date.
+   - The direction does not come free. Published ways of tying the twist to the matter surplus give left-handed in one
+     case and right-handed in another (Vachaspati 2001, astro-ph/0101261; Long et al. 2014, arXiv:1309.2315). Ashley's
+     flaw would have to say which, before anyone looks.
+2. **Twisted gravitational waves from the start.** If gravity was wound up and broke, the waves it threw off should
+   have one handedness more than the other, the same as lead 1.
+   - Where it would show: a match between two patterns in the oldest light that should be zero if neither hand is favored
+     (the TB and EB correlations of the cosmic microwave background). The swirl pattern alone does not show handedness.
+   - No waves from the start of the universe have been detected yet, of either hand. The LiteBIRD satellite will look;
+     its launch has been given as 2032 and, more recently, 2036 (to verify). Its own team expects most of its power to
+     come from the swirl itself, not from these matches (arXiv:2312.00717).
+   - Other published ideas also give twisted waves, so finding them would fit this picture without singling it out.
+3. **Dark energy fading as black holes take it in. Tried, and too small.**
+   - DESI's 2025 results favor a changing, apparently weakening dark energy at 2.8 to 4.2 sigma, depending on the data
+     combined (arXiv:2503.14738), short of a discovery.
+   - Arithmetic: all stellar black holes today hold about 5 x 10^7 Suns per cubic megaparsec, about 4 x 10^-4 of the
+     universe's energy (Sicilia et al. 2022, arXiv:2110.15607), and supermassive ones add about 1 percent to that. Dark
+     energy is about 0.69. If what a hole swallows adds to its mass, black holes cannot have taken in more than about
+     0.05 percent of today's dark energy. DESI's best fits have it down by roughly 7 to 19 percent from its peak (our
+     arithmetic from their published fits, to verify), a hundred times more or beyond.
+   - So the direction agrees and the size does not, and DESI cannot be counted as support. The lead lives only if the
+     swallowed energy does not show up as the hole's mass; then he would have to say where it goes.
+   - Published papers linking the two run the other way: black holes as the *source* of dark energy, not a drain (Farrah,
+     Croker et al. 2023, ApJL 944 L31; disputed). On the call Claude said a paper has them soaking it up. That was wrong.
+
+*His question: is it the underlying physics that changes?* It has a respectable small version: in standard theory the
+electromagnetic and weak forces were one until the early universe cooled, then separated in a change of state. The
+deeper law is the same before and after; what changes is how it shows itself. Read that way, it fits both his working
+choice of this morning (the laws the same in every universe) and step 7. Read as the laws themselves changing from one
+universe to the next, it contradicts both. Which he means is open.
+
+**For Ashley**
+1. When the state changes, does the deep law change, or only how it shows itself?
+2. If a black hole swallows dark energy, does the hole get heavier?
+3. Which way does the flaw twist, left or right, and what in the picture decides it?
+
+**For Emily**
+1. In your picture photons cannot reach the slab. Could the squeeze of two opposed fields still be read in your terms,
+   as the two like-handed pieces gravity presses together at the rim?
+
+Drafted with Claude (Anthropic) in conversation with Ashley.
